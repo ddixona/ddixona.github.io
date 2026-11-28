@@ -1,0 +1,318 @@
+body {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.5;
+}
+
+.merriweather-regular {
+  font-family: "Merriweather", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lato-regular {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1 {
+    color: #6E2A1E;
+    font-family: "Merriweather",serif;
+}
+
+h2 {
+    color: #AD3434;
+    font-style: italic;
+    font-size:1.5rem;
+    font-family: "Merriweather",serif;
+
+}
+
+h3 {
+    color: #A35F00;
+    font-size:1.75rem;
+    font-family: "Merriweather",serif;
+}
+
+h4 {
+    color: #420400;
+    font-style:italic;
+}
+
+h5 {
+    color:#420400;
+}
+
+p {
+    color:#420400;
+    font-size:1.2rem;
+    font-family: "lato", sans-serif;
+    max-width: 800px;
+}
+
+a {
+    color: #Ad3434;
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #AD3434;
+    color: white;
+    padding: 10px;
+}
+footer p {
+    color: white;
+}
+button {
+    background-color: #AD3434;
+    color:white;
+    border-radius: 5px;
+}
+
+nav {
+    padding:10px;
+}
+
+.navbar {
+    background-color: #AD3434;
+}
+
+.navbar-burger {
+    color: white;
+}
+
+#navMenu {
+    background-color: #AD3434;
+}
+.navbar-item {
+    color: white;
+    font-family: "lato", sans-serif;
+
+}
+
+.navbar-item:hover,.navbar-item:focus  {
+ background-color: #6E2A1E;
+ border-radius:5px;
+ text-decoration: underline;
+ transition: background-color .7s ease;
+}
+
+nav h1{
+    color: white;
+    font-size: 2rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    display:flex;
+        align-items: center;
+        justify-content: center;
+    border: solid #420400 15px;
+    height:150px;
+    margin:15px;
+    text-align: center;
+    box-shadow: 0 0 10px #420400;
+    animation: lift 3s ease-in-out;
+}
+
+.hero h1{
+    font-size: 2.5rem;
+}
+.blurb {
+    background-color: #FEF8EC;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 3px 3px 3px 3px #FADFAD;
+}
+
+.content{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 110px 110px 110px;
+    grid-template-rows: 120px 120px 120px;
+    padding: 5px;
+    margin:10px;
+    grid-gap:0px;
+}
+
+.gallery img {
+    width: 110px;
+    height: 120px;
+}
+
+.gallery img:hover, .gallery img:focus {
+animation: pop 3s ease;
+}
+
+.cardblock {
+    display: flex;
+    flex-direction: column;
+    background-color: #FEF8EC;
+    padding: 20px;
+    margin:15px;
+    overflow: hidden;
+    border-radius: 10px;
+    border: solid 2px #FADFAD;
+}
+
+.cardimg {
+    width:75%;
+    height:75%;
+    object-fit:contain; 
+    margin:10px;
+}
+
+.cardblock li {
+    color: #420400;
+    font-size: 1.2rem;
+    font-family: "lato", sans-serif;
+    padding:10px;
+    margin-left:20px;
+
+}
+
+.lessontext {
+    padding:10px;
+}
+
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align:center;
+    background-color: #FEF8EC;
+    padding: 10px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: solid 2px #FADFAD;
+    animation: lift 3s ease-in-out;
+}
+
+form h1{
+    font-size:2rem;
+}
+
+input, textarea {
+    margin: 5px;
+    padding: 5px;
+    border-radius: 5px;
+    width: 90%;
+    font-size:1.5rem;
+}
+
+button {
+    background-color: #AD3434;
+    font-size: 1.5rem;
+    color:white;
+    padding: 10px 40px 10px 40px;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-family: "lato", sans-serif;
+}
+
+#slidembed {
+    position: relative;
+    height:500px;
+}
+
+@keyframes pop {
+    0% {transform: scale(.9)}
+
+    50% {transform: scale(1.15);}
+    
+   100% {transform: scale(1);
+    }
+}
+
+@keyframes lift {
+    0% {transform: translateY(0px)}
+    50% {transform: translateY(-15px)}
+    100% {transform: translateY(15px)}
+}
+
+
+@media screen and (min-width:1024px) {
+
+.navbar {
+    background: #AD3434;
+}
+.navbar-brand {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.navbar-start {
+    margin-left: auto;
+    margin-right:5px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar-end {
+    margin: 0;
+}
+
+
+.gallery {
+    display: grid;
+    grid-template-columns: 270px 270px 270px;
+    grid-template-rows: 280px 280px 280px;
+    padding: 5px;
+    margin:10px;
+    grid-gap:0px;
+}
+
+.gallery img {
+    width: 270px;
+    height: 280px;
+}
+
+.programbody{
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    grid-template-rows: 1fr;
+    grid-gap:20px
+}
+
+.programcontent {
+    grid-column:1/2;
+}
+
+form{
+    grid-column:2/3;
+}
+
+.lessoncard {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+.cardimg {
+    grid-column:2/3;
+    grid-row:1/3;
+    height:100%;
+    width:100%;
+    object-fit: contain;
+}
+
+.lessontext {
+    grid-column:1/2;
+    grid-row: 1/3;
+}
+
+}
