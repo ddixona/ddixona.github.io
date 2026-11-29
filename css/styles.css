@@ -70,6 +70,14 @@ button {
     border-radius: 5px;
 }
 
+button:hover, button:focus{
+    background-color:#6E2A1E;
+    border:#420400 10px;
+    transition: .9s ease;
+}
+
+
+
 nav {
     padding:10px;
 }
@@ -213,6 +221,11 @@ input, textarea {
     border-radius: 5px;
     width: 90%;
     font-size:1.5rem;
+}
+
+input:hover, input:focus, textarea:hover, textarea:focus{
+    border:solid #420400 5px;
+    transition: .2s ease;
 }
 
 button {
